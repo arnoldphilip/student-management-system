@@ -1,0 +1,16 @@
+student_id,name,email,phone,batch,department,address,status
+2023001,John Smith,john.smith@example.com,1234567890,2023,Computer Science,123 Main St, Active
+2023002,Emily Johnson,emily.j@example.com,2345678901,2023,Electrical Engineering,456 Oak Ave, Active
+2023003,Michael Brown,michael.b@example.com,3456789012,2023,Mechanical Engineering,789 Pine St, Active
+2023004,Sarah Davis,sarah.d@example.com,4567890123,2023,Computer Science,321 Elm St, Active
+2023005,David Wilson,david.w@example.com,5678901234,2023,Civil Engineering,654 Maple Dr, Active
+2023006,Lisa Anderson,lisa.a@example.com,6789012345,2023,Computer Science,987 Cedar Ln, Active
+2023007,Robert Taylor,robert.t@example.com,7890123456,2023,Electrical Engineering,147 Birch Rd, Active
+2023008,Jennifer Lee,jennifer.l@example.com,8901234567,2023,Mechanical Engineering,258 Spruce St, Active
+2023009,William Clark,william.c@example.com,9012345678,2023,Computer Science,369 Willow Ave, Active
+2023010,Patricia Hall,patricia.h@example.com,0123456789,2023,Civil Engineering,741 Oak St, Active
+2022001,James White,james.w@example.com,1234567891,2022,Computer Science,852 Pine Ave, Active
+2022002,Mary Martin,mary.m@example.com,2345678902,2022,Electrical Engineering,963 Elm Dr, Active
+2022003,Charles Thompson,charles.t@example.com,3456789013,2022,Mechanical Engineering,159 Maple Ln, Active
+2022004,Elizabeth Garcia,elizabeth.g@example.com,4567890124,2022,Computer Science,753 Cedar Rd, Active
+2022005,Joseph Martinez,joseph.m@example.com,5678901235,2022,Civil Engineering,951 Birch St, Active 
